@@ -1,0 +1,33 @@
+{
+  "lighting": "vialrgb",
+  "name": "Theseus_4x6",
+  "vendorId": "0xA9F8",
+  "productId": "0x1010",
+  "matrix": {"rows": 10,"cols": 6},
+  "customKeycodes": [
+    {"name": "SCROLL_VERT", "title": "Vertical trackball scroll (hold; use DPI keys to adjust scroll DPI)", "shortName": "SCRL"},
+    {"name": "VOLUME_SCROLL", "title": "Adjust volume using trackball scroll (hold; use DPI keys to adjust volume DPI)", "shortName": "VLMSCRL"},
+    {"name": "SNIPER_MODE", "title": "Enable sniper mode for trackball (hold)", "shortName": "SNIPER"},
+    {"name": "DPI_UP", "title": "Increase active mode DPI by 100, saved to EEPROM (hold SNIPER, SCRL or VLMSCRL for that mode)", "shortName": "DPI +"},
+    {"name": "DPI_DOWN", "title": "Decrease active mode DPI by 100, saved to EEPROM (hold SNIPER, SCRL or VLMSCRL for that mode)", "shortName": "DPI -"},
+    {"name": "DPI_DEFAULT", "title": "Default DPI for the active mode, saved to EEPROM: cursor/scroll/volume 1600, sniper 800", "shortName": "Default DPI"},
+    {"name": "SET_COLOR", "title": "Copy main RGB color to this layer's indicators and save to EEPROM (layers 0-13)", "shortName": "COLOR"},
+    {"name": "SNIPER_AUTO_TOGGLE", "title": "Toggle automatic sniper mode while layer 13 is active (saved to EEPROM)", "shortName": "SNP AUTO"},
+    {"name": "INDICATOR_BRIGHTNESS_UP", "title": "Increase indicator brightness for all layers (10 levels, saved to EEPROM)", "shortName": "IND +"},
+    {"name": "INDICATOR_BRIGHTNESS_DOWN", "title": "Decrease indicator brightness for all layers (10 levels, saved to EEPROM)", "shortName": "IND -"}
+  ],
+  "layouts": {
+    "keymap":
+    [
+["0,0","0,1",{"x":0.25},"0,2",{"x":0.25},"0,3",{"x":0.25},"0,4","0,5",{"x":3.5},"5,0","5,1",{"x":0.25},"5,2",{"x":0.25},"5,3",{"x":0.25},"5,4","5,5"],
+["1,0","1,1",{"x":0.25},"1,2",{"x":0.25},"1,3",{"x":0.25},"1,4","1,5",{"x":3.5},"6,0","6,1",{"x":0.25},"6,2",{"x":0.25},"6,3",{"x":0.25},"6,4","6,5"],
+["2,0","2,1",{"x":0.25},"2,2",{"x":0.25},"2,3",{"x":0.25},"2,4","2,5",{"x":3.5},"7,0","7,1",{"x":0.25},"7,2",{"x":0.25},"7,3",{"x":0.25},"7,4","7,5"],
+["3,0","3,1",{"x":0.25},"3,2",{"x":0.25},"3,3",{"x":0.25},"3,4","3,5",{"x":3.5},"8,0","8,1",{"x":0.25},"8,2",{"x":0.25},"8,3",{"x":0.25},"8,4","8,5"],
+[{"r":30,"rx":6,"ry":4.25,"y":0.5,"x":-0.75},"4,0","4,1","4,2"],
+[{"x":0.25},"4,4","4,3"],
+[{"r":-30,"rx":11,"y":0.5,"x":-2},"9,1","9,0"],
+[{"x":-2},"9,2"]
+
+    ]
+  }
+}
